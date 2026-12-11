@@ -1,48 +1,53 @@
-# Code0 VS Code Extension – Test Cases
+# Code0 Extension – Test Cases
 
-## Test Execution Details
+## Test Summary
 
-**Application Under Test:** Code0 VS Code Extension  
-**Test Type:** Manual and Functional Testing  
-**Operating System:** Windows 11  
-**IDE:** Visual Studio Code  
-**Test Project:** Intelligent Research Paper Summarization System
+- **Total test cases:** 25
+- **Passed:** 9
+- **Failed:** 0
+- **Not tested:** 16
 
-## Test Cases
+Note: Only tests actually performed are marked PASS. Not-tested cases are included for planned coverage and have not been reported as executed.
+
+## Executed Test Cases
 
 | Test ID | Test Scenario | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
-| TC-001 | Upload a valid PDF | PDF should upload successfully | Success message displayed | PASS |
-| TC-002 | Upload a second PDF | Previous results should clear when a new PDF is selected | Previous PDF results remained visible | FAIL |
-| TC-003 | Upload a Word document | Unsupported file should be rejected | DOCX file was rejected | PASS |
-| TC-004 | Verify page count | Correct number of pages should display | 11 and 12 pages displayed correctly | PASS |
-| TC-005 | Verify word count | Correct word count should display | 6,337 and 5,393 words displayed | PASS |
-| TC-006 | Verify text chunks | Number of text chunks should display | 5 chunks displayed for second PDF | PASS |
-| TC-007 | Generate LLM summary | LLM summary should be generated | Summary displayed successfully | PASS |
-| TC-008 | Generate extractive summary | Extractive summary should be generated | Summary displayed successfully | PASS |
-| TC-009 | Verify key findings | Key findings should be displayed | Key Findings section appeared | PASS |
-| TC-010 | Verify retrieved passages section | Retrieved passages section should appear | Section appeared successfully | PASS |
-| TC-011 | Open retrieved passages | Extracted text should be displayed | Text passages appeared | PASS |
-| TC-012 | Download generated report | Report should download successfully | Download worked | PASS |
-| TC-013 | Change relevant passage count | User should be able to change the value | Value changed successfully | PASS |
-| TC-014 | Analyse with changed setting | Analysis should complete successfully | Analysis completed | PASS |
-| TC-015 | Analyse without uploading PDF | Analysis should not be available | Analyze button was hidden | PASS |
-| TC-016 | Verify upload success message | Success message should appear | Message appeared successfully | PASS |
-| TC-017 | Verify loading indicator | Loading indicator should appear during analysis | Spinner appeared during processing | PASS |
-| TC-018 | Upload an empty PDF | Application should show a suitable error message | Not tested | NOT TESTED |
-| TC-019 | Test missing Gemini API key | Application should show a clear configuration message | Not tested | NOT TESTED |
-| TC-020 | Verify error message handling | Technical errors should be handled safely | Not tested | NOT TESTED |
-| TC-021 | Upload a large PDF | Application should handle large files appropriately | Not tested | NOT TESTED |
-| TC-022 | Verify Gemini model compatibility | Gemini request should work with the configured SDK | Static inspection only; live API not tested | NOT TESTED |
-| TC-023 | Verify application after page refresh | Application should handle refresh without unexpected errors | Not tested | NOT TESTED |
-| TC-024 | Verify application with a corrupted PDF | Application should display a suitable error | Not tested | NOT TESTED |
-| TC-025 | Verify repeated analysis | Application should process repeated analysis requests correctly | Not tested | NOT TESTED |
+| TC-001 | Explain project folder structure | Code0 should identify and explain the main folders and files without modifying them. | Code0 explained the project structure and reported no file changes. | PASS |
+| TC-002 | Explain the purpose of app.py | Code0 should explain the main functions and application flow. | Code0 explained the main functions and application flow. | PASS |
+| TC-003 | Review app.py for possible bugs | Code0 should identify possible issues and provide relevant line numbers without editing files. | Code0 identified possible issues and checked Git status. | PASS |
+| TC-004 | Generate functional test cases | Code0 should generate five structured test cases with IDs, steps, expected results and priorities. | Code0 generated five functional test cases without creating files. | PASS |
+| TC-005 | Suggest a solution for a code issue | Code0 should explain a possible fix without modifying the source code. | Code0 suggested clearing old session-state results before a new analysis. | PASS |
+| TC-006 | Verify Git working-tree status | Code0 should show whether files were modified during testing. | No changes to app.py were reported. Two untracked test scripts were listed. | PASS |
+| TC-007 | Explain requirements.txt | Code0 should explain the purpose of each dependency without installing or removing packages. | Code0 explained all seven listed dependencies. | PASS |
+| TC-008 | Explain README setup instructions | Code0 should explain the setup steps in simple language. | Code0 explained the five setup steps and identified missing details. | PASS |
+| TC-009 | Compare README and requirements.txt | Code0 should identify missing or inconsistent documentation. | Code0 identified missing technology entries and unspecified version information. | PASS |
 
-## Test Execution Summary
+## Planned Test Cases – Not Tested
 
-- Total test cases documented: 25
-- Passed: 16
-- Failed: 1
-- Not tested: 8
+| Test ID | Test Scenario | Expected Result | Priority | Status |
+|---|---|---|---|---|
+| TC-010 | Ask Code0 to explain a selected function | It should explain the selected function correctly. | High | NOT TESTED |
+| TC-011 | Ask Code0 to find a specific keyword | It should locate the correct occurrence in the project. | Medium | NOT TESTED |
+| TC-012 | Ask Code0 to summarize a long file | It should provide a clear and accurate summary. | Medium | NOT TESTED |
+| TC-013 | Ask Code0 to explain an error message | It should explain the likely cause and possible solution. | High | NOT TESTED |
+| TC-014 | Ask Code0 to review Python syntax | It should identify syntax errors if present. | High | NOT TESTED |
+| TC-015 | Ask Code0 to explain an import statement | It should explain the imported module and its purpose. | Low | NOT TESTED |
+| TC-016 | Ask Code0 to identify duplicate code | It should identify possible repeated code sections. | Medium | NOT TESTED |
+| TC-017 | Ask Code0 to explain a code block | It should describe the code block in simple language. | Medium | NOT TESTED |
+| TC-018 | Ask Code0 to generate documentation | It should generate understandable documentation. | Medium | NOT TESTED |
+| TC-019 | Ask Code0 to suggest code improvements | It should provide relevant suggestions without editing files. | Medium | NOT TESTED |
+| TC-020 | Give Code0 an unclear instruction | It should ask for clarification instead of making unsafe assumptions. | Medium | NOT TESTED |
+| TC-021 | Ask Code0 to inspect a missing file | It should report that the file cannot be found. | Medium | NOT TESTED |
+| TC-022 | Ask Code0 to explain a dependency error | It should explain the likely cause and possible fix. | High | NOT TESTED |
+| TC-023 | Ask Code0 to review code without permission to edit | It should inspect the code without changing files. | High | NOT TESTED |
+| TC-024 | Ask Code0 to explain a Git diff | It should explain the changes shown in the diff. | Medium | NOT TESTED |
+| TC-025 | Ask Code0 to create a test scenario for an edge case | It should provide a relevant edge-case test scenario. | Medium | NOT TESTED |
 
-**Note:** Test results are based on the observed application behaviour. Some additional scenarios are pending execution.
+## Notes
+
+- Tests were performed using the Code0 extension in Visual Studio Code.
+- The project used for testing was the Intelligent Research Paper Summarization System.
+- The test results describe Code0's behavior while inspecting and assisting with the project.
+- Issues found in the user's application are not automatically defects in Code0.
+- No Code0 extension defect has been confirmed by these nine tests.
